@@ -1,12 +1,9 @@
-
 # Use official Python base image
-# FROM python:3.10-slim
-FROM public.ecr.aws/docker/library/python:3.11-slim
-
+FROM python:3.11-slim
 
 # Set environment variables
-ENV PYTHONDONTWRITEBYTECODE 1
-ENV PYTHONUNBUFFERED 1
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
 
 # Set work directory
 WORKDIR /app
